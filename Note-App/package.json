@@ -1,0 +1,16 @@
+{
+    "name": "book-note",
+    "version": "0.1.2",
+    "description": "Консольное приложение для заметок",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node --watch index.js",
+        "build": "echo 'Сборка не требуется'",
+        "test": "echo 'Тесты не настроены'"
+    },
+    "keywords": ["notes", "console", "app"],
+    "author": "@Gabryelf",
+    "license": "ISC"
+}
